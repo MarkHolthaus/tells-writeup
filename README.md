@@ -2,7 +2,7 @@
 
 Tells is a poker roguelike that grades every decision you make against a solved strategy table, then lets you clear a level by playing accurately and beating the table. It is a game I am building, planned as a paid Steam release, so the code is private. This repo is the engineering story.
 
-I design, build and test it alongside agentic coding agents. The test suite has 585 tests (480 game, 105 pipeline, Python `unittest`). The part worth reading is how I checked whether the game's scoring does what I designed it to do.
+I design, build and test it alongside agentic coding agents. The test suite has 590 tests (485 game, 105 pipeline, Python `unittest`). The part worth reading is how I checked whether the game's scoring does what I designed it to do.
 
 ## The question
 
